@@ -1,0 +1,61 @@
+
+assignment
+Introdução ao DOM
+FLAVIO ALEX SANDER DE FARIA
+•
+09:28 (editado: 09:32)
+Siga as instruções :
+
+1 - Baixe todos os arquivos anexados;
+2 - Crie uma pasta e adicione os arquivos ;
+3 - Abra a pasta no VsCode;
+index.html
+HTML
+
+manha.png
+Imagem
+
+noite.png
+Imagem
+
+style.css
+CSS
+
+tarde.png
+Imagem
+
+Como Utilizar o VsCode - Presentation
+https://canva.link/9g4h3e5yvrbk9lk
+
+Comentários da turma
+Seus trabalhos
+Atribuído
+Comentários particulares
+body{
+    background: rgb(70,140,236);/*Cor de fundo */
+    font: normal 15pt Arial;/*Fonte do texto */
+
+}
+header{
+    color: white;/*Cor do texto */
+    text-align: center;/*Centraliza o texto */
+}
+section{
+    background-color: white;/*Cor de fundo */
+    border-radius: 10px;/*Borda arredondada */
+    padding: 15px;/*Espaçamento interno */
+    width: 500px;/*Largura */
+    margin: auto;/*Centraliza */
+    box-shadow:5px 5px 5px rgba(0, 0, 0, 0.418);/*Sombra */
+}
+footer{
+    color: white;/*Cor do texto */
+    text-align: center;/*Centraliza o texto */
+    font-style: italic;/*Itálico */
+}
+div{
+    text-align: center;/*Centraliza o texto */
+    
+    padding: 8px;
+
+}
